@@ -50,6 +50,8 @@ and how releases work.
    to `CHANGELOG.md` under **Unreleased**.
 6. Commit using [Conventional Commits](https://www.conventionalcommits.org/):
    `feat: support GitHub alerts`, `fix: keep query string on image URLs`.
+   AI coding agents commit only when the person they work for explicitly asks them to (see
+   [AGENTS.md](AGENTS.md)).
 7. Open a pull request and fill in the template. Keep PRs focused and small (ideally under
    20 files); split large work into several PRs.
 
